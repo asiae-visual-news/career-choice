@@ -1,7 +1,7 @@
 (()=>{
 const target=document.getElementById('career-choice'), script=document.currentScript;
 if(!target||!script||target.dataset.loaded)return;target.dataset.loaded='1';
-const url=new URL('index.html?v=3',script.src), frame=document.createElement('iframe');
+const url=new URL('index.html?v=5',script.src), frame=document.createElement('iframe');
 frame.title='청년들의 달라진 직장관';frame.src=url.href;frame.setAttribute('scrolling','no');
 frame.style.cssText='display:block;width:100%;border:0;margin:0;padding:0;height:1000px;background:#a8e1e5';
 target.style.cssText='display:block!important;position:relative!important;max-width:none!important;margin:0!important;padding:0!important;overflow:visible!important;box-sizing:border-box!important';
